@@ -13,7 +13,7 @@
 - **细节贴心**：透明 PNG / WebP 转 JPG 自动填充白底并校正 EXIF 方向；本地离线运算不传云端，保护设计稿隐私。
 - **防误删保护**：可选转换成功后将源文件**安全移入 Windows 回收站**，配合醒目大号粗体确认弹窗，误操作也可还原。
 - 👉 [仓库主页](https://github.com/chinabestdata/jpg2webp) | [直接下载单文件 EXE](https://github.com/chinabestdata/jpg2webp/releases)
-![GitHub All Releases](https://img.shields.io/github/downloads/chinabestdata/jpg2webp/total?label=EXE%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F&color=blue)
+- ![GitHub All Releases](https://img.shields.io/github/downloads/chinabestdata/jpg2webp/total?label=EXE%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F&color=blue)
 ---
 
 ### 2. [mobile](https://github.com/chinabestdata/mobile) — 中国移动流量收件箱（兼容电信 / 联通 / 广电）
@@ -22,7 +22,7 @@
 - **离线缓存与合并通知**：`SQLite` + 离线页面缓存，断网秒开；后台增量同步后仅合并弹出一条汇总通知。
 - **多端可用**：支持中国移动 `2G 日包` 聚合与电信/联通/广电活动识别，同时提供 **iOS / Web 离线 PWA 网页版**。
 - 👉 [仓库主页](https://github.com/chinabestdata/mobile) | [下载 Android APK](https://github.com/chinabestdata/mobile/releases) | [在线打开 PWA 网页版](https://chinabestdata.github.io/mobile/)
-![GitHub All Releases](https://img.shields.io/github/downloads/chinabestdata/mobile/total?label=APK%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F&color=brightgreen)
+- ![GitHub All Releases](https://img.shields.io/github/downloads/chinabestdata/mobile/total?label=APK%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F&color=brightgreen)
 ---
 
 ## 🛠️ 技术偏好与理念
